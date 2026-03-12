@@ -1,0 +1,9 @@
+.menu-anchor {
+  scroll-margin-top: 120px;
+}
+.menu-top{
+  position: sticky;
+  top: 80px; /* ヘッダー高さ */
+  background: white;
+  z-index: 40;
+}

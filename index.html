@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUMIÈRE COFFEE ROASTERS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body class="bg-white " data-page="home">
+  <div id="site-header" class="component-shell"></div>
+
+  <main class="pt-20 min-h-screen">
+    <div class="page-transition">
+      <section class="p-4 md:p-8">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 bg-[#d4e9e2] rounded-[2rem] md:rounded-[3rem] overflow-hidden min-h-[500px] lg:min-h-[700px]">
+          <div class="p-10 md:p-20 flex flex-col justify-center">
+            <span class="inline-block px-3 py-1 rounded-full bg-[#1e3932] text-white text-[9px] font-bold tracking-[0.2em] mb-6 self-start uppercase">Seasonal Selection</span>
+            <h1 class="text-4xl md:text-7xl font-black text-[#1e3932] leading-tight mb-8 tracking-tighter italic">ピスタチオ &<br>ハニーラテ.</h1>
+            <p class="text-[#1e3932]/80 text-lg mb-10 font-medium leading-relaxed hero-copy">
+              春の訪れを感じる、華やかなピスタチオの香りと蜂蜜の優しい甘さ。今だけの特別な一杯。
+            </p>
+            <div class="flex flex-wrap gap-4">
+              <a href="menu.html" class="px-8 py-4 rounded-full bg-[#1e3932] text-white font-bold text-[10px] tracking-widest hover:bg-black transition-all shadow-lg">メニューへ</a>
+              <a href="story.html" class="px-8 py-4 rounded-full border border-[#1e3932] text-[#1e3932] font-bold text-[10px] tracking-widest hover:bg-white/30 transition-all">理念</a>
+            </div>
+          </div>
+          <div class="relative min-h-[350px]">
+            <img src="images/home/新作画像.png" alt="Special Drink" class="absolute inset-0 w-full h-full object-cover">
+          </div>
+        </div>
+      </section>
+
+      <section class="py-24 max-w-7xl mx-auto px-6">
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+          <div class="order-2 md:order-1">
+            <img src="images/home/メインビジュアル.png" class="rounded-[3rem] shadow-2xl" alt="Roasting">
+          </div>
+          <div class="order-1 md:order-2 space-y-8">
+            <h2 class="text-5xl font-black text-[#1e3932] tracking-tighter italic">Perfect Roast.</h2>
+            <p class="text-stone-500 text-lg font-medium leading-relaxed">
+              LUMIÈREの豆はすべて、自社焙煎所にて熟練のロースターが毎日丁寧に仕上げています。豆それぞれの個性を最大限に引き出す、独自のプロファイル。
+            </p>
+            <div class="space-y-4">
+              <div class="flex items-start space-x-4">
+                <div class="w-10 h-10 rounded-full bg-stone-100 flex items-center justify-center flex-shrink-0 text-[#1e3932] font-bold italic">01</div>
+                <div>
+                  <h4 class="font-bold text-stone-800">厳選された生豆</h4>
+                  <p class="text-sm text-stone-400">世界中の農園から直接買い付けた高品質なシングルオリジン。</p>
+                </div>
+              </div>
+              <div class="flex items-start space-x-4">
+                <div class="w-10 h-10 rounded-full bg-stone-100 flex items-center justify-center flex-shrink-0 text-[#1e3932] font-bold italic">02</div>
+                <div>
+                  <h4 class="font-bold text-stone-800">緻密な焙煎管理</h4>
+                  <p class="text-sm text-stone-400">温度と時間を1秒単位でコントロールし、鮮度を保ちます。</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-20 bg-stone-50">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="flex justify-between items-end mb-12">
+            <h2 class="text-4xl font-black text-[#1e3932] tracking-tighter italic">Latest News.</h2>
+            <a href="#" class="text-[10px] font-bold tracking-widest text-stone-400 hover:text-black">VIEW ALL</a>
+          </div>
+          <div class="grid md:grid-cols-3 gap-8">
+            <div class="group cursor-pointer news-card">
+              <div class="overflow-hidden rounded-2xl mb-4">
+                <img src="images/home/新店サンプル.png" class="group-hover:scale-105 transition duration-500" alt="新店オープン">
+              </div>
+              <span class="text-[10px] font-bold text-stone-400 tracking-widest">2024.03.15</span>
+              <h3 class="font-bold text-stone-800 mt-2">新店オープンのお知らせ：目黒リバーサイド</h3>
+            </div>
+            <div class="group cursor-pointer news-card">
+              <div class="overflow-hidden rounded-2xl mb-4">
+                <img src="images/home/ワークショップ.png" class="group-hover:scale-105 transition duration-500" alt="ワークショップ">
+              </div>
+              <span class="text-[10px] font-bold text-stone-400 tracking-widest">2024.03.10</span>
+              <h3 class="font-bold text-stone-800 mt-2">春のワークショップ：美味しいラテの作り方</h3>
+            </div>
+            <div class="group cursor-pointer news-card">
+              <div class="overflow-hidden rounded-2xl mb-4">
+                <img src="images/home/限定情報.png" class="group-hover:scale-105 transition duration-500" alt="限定豆">
+              </div>
+              <span class="text-[10px] font-bold text-stone-400 tracking-widest">2024.03.01</span>
+              <h3 class="font-bold text-stone-800 mt-2">限定豆：エチオピア・イルガチェフェ販売開始</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-24 max-w-4xl mx-auto px-6 text-center">
+        <h2 class="text-4xl font-black text-[#1e3932] mb-6 tracking-tighter italic">Join Our Community.</h2>
+        <p class="text-stone-500 mb-10 font-medium">新作情報や、ロースター秘蔵のコーヒー豆情報をメールでお届けします。</p>
+        <div class="flex flex-col sm:flex-row gap-4 max-w-md mx-auto">
+          <input type="email" placeholder="Email Address" class="flex-1 px-6 py-4 rounded-full bg-stone-100 focus:outline-none focus:ring-2 focus:ring-[#1e3932]/10 text-sm">
+          <button class="px-8 py-4 rounded-full bg-black text-white font-bold text-[10px] tracking-widest">登録</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="site-footer" class="component-shell"></div>
+
+  <script src="js/icons.js"></script>
+  <script src="js/common.js"></script>
+  
+</body>
+</html>

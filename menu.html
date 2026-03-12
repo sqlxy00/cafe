@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | LUMIÈRE</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/menu.css">
+</head>
+<body class="bg-white " data-page="menu">
+  <div id="site-header" class="component-shell"></div>
+
+  <main class="min-h-screen">
+    <div class="page-transition max-w-7xl mx-auto px-6">
+      <div class="menu-top flex flex-col md:flex-row md:items-end justify-between mb-16 gap-4 border-b border-stone-100 pb-8">
+        <h1 class="text-5xl font-black text-[#1e3932] tracking-tighter italic">Menu.</h1>
+        <div class="flex flex-wrap gap-x-8 gap-y-4 text-[11px] font-black tracking-widest text-stone-400">
+          <a href="#drink-coffee" class="text-black hover:text-black transition">コーヒー</a>
+          <a href="#drink-latte" class="hover:text-black transition">ラテ</a>
+          <a href="#drink-frappe" class="hover:text-black transition">フラペチーノ</a>
+          <a href="#food" class="hover:text-black transition">フード</a>
+          <a href="#dessert" class="hover:text-black transition">デザート</a>
+        </div>
+      </div>
+
+      <section id="drink-coffee" class="mb-24 menu-anchor">
+        <h2 class="text-xs font-black tracking-[0.3em] text-stone-300 mb-12 uppercase">ドリンク / コーヒー</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-16">
+          <div class="card-hover group cursor-pointer">
+            <div class="aspect-[4/5] rounded-[2rem] overflow-hidden bg-stone-100 mb-6 border border-stone-100">
+              <img src="images/menu/ドリップコーヒー.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="ドリップコーヒー">
+            </div>
+            <h3 class="font-bold text-lg text-stone-800">ドリップコーヒー</h3>
+            <p class="text-xs font-bold text-stone-400 tracking-widest mt-1 mb-2">¥480 ~</p>
+            <p class="text-xs text-stone-400 font-medium leading-relaxed">本日の厳選豆を丁寧にハンドドリップ。</p>
+          </div>
+          <div class="card-hover group cursor-pointer">
+            <div class="aspect-[4/5] rounded-[2rem] overflow-hidden bg-stone-100 mb-6 border border-stone-100">
+              <img src="images/menu/コールドブリュー.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="コールドブリュー">
+            </div>
+            <h3 class="font-bold text-lg text-stone-800">コールドブリュー</h3>
+            <p class="text-xs font-bold text-stone-400 tracking-widest mt-1 mb-2">¥550 ~</p>
+            <p class="text-xs text-stone-400 font-medium leading-relaxed">12時間かけて低温抽出した、クリアな味わい。</p>
+          </div>
+          <div class="card-hover group cursor-pointer">
+            <div class="aspect-[4/5] rounded-[2rem] overflow-hidden bg-stone-100 mb-6 border border-stone-100">
+              <img src="images/menu/アメリカーノ.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="アメリカーノ">
+            </div>
+            <h3 class="font-bold text-lg text-stone-800">アメリカーノ</h3>
+            <p class="text-xs font-bold text-stone-400 tracking-widest mt-1 mb-2">¥450 ~</p>
+            <p class="text-xs text-stone-400 font-medium leading-relaxed">エスプレッソをお湯で割った、すっきりしたコク。</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="drink-latte" class="mb-24 menu-anchor">
+        <h2 class="text-xs font-black tracking-[0.3em] text-stone-300 mb-12 uppercase">ドリンク / ラテ</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-16">
+          <div class="card-hover group cursor-pointer">
+            <div class="aspect-[4/5] rounded-[2rem] overflow-hidden bg-stone-100 mb-6 border border-stone-100">
+              <img src="images/menu/カフェラテ.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="カフェラテ">
+            </div>
+            <h3 class="font-bold text-lg text-stone-800">カフェラテ</h3>
+            <p class="text-xs font-bold text-stone-400 tracking-widest mt-1 mb-2">¥520 ~</p>
+            <p class="text-xs text-stone-400 font-medium leading-relaxed">きめ細かなミルクとエスプレッソの完璧なバランス。</p>
+          </div>
+          <div class="card-hover group cursor-pointer">
+            <div class="aspect-[4/5] rounded-[2rem] overflow-hidden bg-stone-100 mb-6 border border-stone-100">
+              <img src="images/menu/フラットホワイト.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="フラットホワイト">
+            </div>
+            <h3 class="font-bold text-lg text-stone-800">フラットホワイト</h3>
+            <p class="text-xs font-bold text-stone-400 tracking-widest mt-1 mb-2">¥540 ~</p>
+            <p class="text-xs text-stone-400 font-medium leading-relaxed">エスプレッソの濃厚なコクを味わうスタイル。</p>
+          </div>
+          <div class="card-hover group cursor-pointer">
+            <div class="aspect-[4/5] rounded-[2rem] overflow-hidden bg-stone-100 mb-6 border border-stone-100">
+              <img src="images/menu/ピスタチオ＆ハニーラテ.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="ハニーピスタチオラテ">
+            </div>
+            <h3 class="font-bold text-lg text-stone-800">ハニーピスタチオラテ</h3>
+            <p class="text-xs font-bold text-stone-400 tracking-widest mt-1 mb-2">¥680</p>
+            <p class="text-xs text-stone-400 font-medium leading-relaxed">ピスタチオの香ばしさと蜂蜜の優しい甘さ。</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="drink-frappe" class="mb-24 menu-anchor">
+        <h2 class="text-xs font-black tracking-[0.3em] text-stone-300 mb-12 uppercase">ドリンク / フラペチーノ</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-16">
+          <div class="card-hover group cursor-pointer">
+            <div class="aspect-[4/5] rounded-[2rem] overflow-hidden bg-stone-100 mb-6 border border-stone-100">
+              <img src="images/menu/キャラメルフラペチーノ.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="キャラメルフラペチーノ">
+            </div>
+            <h3 class="font-bold text-lg text-stone-800">キャラメルフラペチーノ</h3>
+            <p class="text-xs font-bold text-stone-400 tracking-widest mt-1 mb-2">¥620 ~</p>
+            <p class="text-xs text-stone-400 font-medium leading-relaxed">濃厚キャラメルソースがたっぷりのフローズンドリンク。</p>
+          </div>
+          <div class="card-hover group cursor-pointer">
+            <div class="aspect-[4/5] rounded-[2rem] overflow-hidden bg-stone-100 mb-6 border border-stone-100">
+              <img src="images/menu/抹茶クリームフラペチーノ.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="抹茶クリームフラペチーノ">
+            </div>
+            <h3 class="font-bold text-lg text-stone-800">抹茶クリームフラペチーノ</h3>
+            <p class="text-xs font-bold text-stone-400 tracking-widest mt-1 mb-2">¥630 ~</p>
+            <p class="text-xs text-stone-400 font-medium leading-relaxed">濃厚抹茶ソースがたっぷりのフローズンドリンク。</p>
+          </div>
+          <div class="card-hover group cursor-pointer">
+            <div class="aspect-[4/5] rounded-[2rem] overflow-hidden bg-stone-100 mb-6 border border-stone-100">
+              <img src="images/menu/チョコレートクリームフラペチーノ.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="ダークモカフラペチーノ">
+            </div>
+            <h3 class="font-bold text-lg text-stone-800">ダークモカフラペチーノ</h3>
+            <p class="text-xs font-bold text-stone-400 tracking-widest mt-1 mb-2">¥650 ~</p>
+            <p class="text-xs text-stone-400 font-medium leading-relaxed">ビターなチョコチップの食感とコーヒーの香りが絶妙。</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="food" class="mb-24 menu-anchor">
+        <h2 class="text-xs font-black tracking-[0.3em] text-stone-300 mb-12 uppercase">フード</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-16">
+          <div class="card-hover group cursor-pointer">
+            <div class="aspect-square rounded-[2rem] overflow-hidden bg-stone-100 mb-6 border border-stone-100">
+              <img src="images/menu/アボカドトースト.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="アボカドトースト">
+            </div>
+            <h3 class="font-bold text-lg text-stone-800">アボカドトースト</h3>
+            <p class="text-xs font-bold text-stone-400 tracking-widest mt-1 mb-2">¥1,100</p>
+            <p class="text-xs text-stone-400 font-medium leading-relaxed">完熟アボカドとナッツの贅沢なオープンサンド。</p>
+          </div>
+          <div class="card-hover group cursor-pointer">
+            <div class="aspect-square rounded-[2rem] overflow-hidden bg-stone-100 mb-6 border border-stone-100">
+              <img src="images/menu/エッグサンドイッチ.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="エッグサンドイッチ">
+            </div>
+            <h3 class="font-bold text-lg text-stone-800">エッグサンドイッチ</h3>
+            <p class="text-xs font-bold text-stone-400 tracking-widest mt-1 mb-2">¥850</p>
+            <p class="text-xs text-stone-400 font-medium leading-relaxed">濃厚な卵にトリュフオイルを隠し味に添えて。</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="dessert" class="mb-24 menu-anchor">
+        <h2 class="text-xs font-black tracking-[0.3em] text-stone-300 mb-12 uppercase">デザート</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-16">
+          <div class="card-hover group cursor-pointer">
+            <div class="aspect-square rounded-[2rem] overflow-hidden bg-stone-100 mb-6 border border-stone-100">
+              <img src="images/menu/カヌレ.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="フランス風カヌレ">
+            </div>
+            <h3 class="font-bold text-lg text-stone-800">フランス風カヌレ</h3>
+            <p class="text-xs font-bold text-stone-400 tracking-widest mt-1 mb-2">¥350</p>
+            <p class="text-xs text-stone-400 font-medium leading-relaxed">外はカリッと、中はしっとり。ラム酒香る伝統菓子。</p>
+          </div>
+          <div class="card-hover group cursor-pointer">
+            <div class="aspect-square rounded-[2rem] overflow-hidden bg-stone-100 mb-6 border border-stone-100">
+              <img src="images/menu/濃厚ブラウニー.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="濃厚ブラウニー">
+            </div>
+            <h3 class="font-bold text-lg text-stone-800">濃厚ブラウニー</h3>
+            <p class="text-xs font-bold text-stone-400 tracking-widest mt-1 mb-2">¥550</p>
+            <p class="text-xs text-stone-400 font-medium leading-relaxed">カカオ70%の濃厚チョコ。コーヒーのお供に。</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="site-footer" class="component-shell"></div>
+
+  <script src="js/icons.js"></script>
+  <script src="js/common.js"></script>
+  
+</body>
+</html>

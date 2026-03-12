@@ -1,0 +1,64 @@
+<nav class="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-100">
+  <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+    <div class="flex items-center space-x-12">
+      <a href="index.html" class="text-2xl font-black tracking-tighter text-[#1e3932] cursor-pointer">
+        LUMIÈRE
+      </a>
+
+      <!-- PC用メニュー -->
+      <div class="hidden md:flex items-center space-x-8 text-[11px] font-bold tracking-[0.2em] text-[#1e3932]">
+        <a href="menu.html" class="nav-link py-2" data-nav="menu">メニュー</a>
+        <a href="story.html" class="nav-link py-2" data-nav="story">ストーリー</a>
+        <a href="store.html" class="nav-link py-2" data-nav="store">ストア</a>
+        <a href="rewards.html" class="nav-link py-2" data-nav="rewards">リワード</a>
+      </div>
+    </div>
+
+    <!-- 右側 -->
+    <div class="flex items-center space-x-3">
+      <!-- PC用ボタン -->
+      <button class="hidden sm:block md:block px-5 py-2 rounded-full border border-black text-[10px] font-bold tracking-widest hover:bg-black/5 transition">
+        新規登録
+      </button>
+      <button class="hidden sm:block md:block px-5 py-2 rounded-full bg-black text-white text-[10px] font-bold tracking-widest hover:bg-gray-800 transition shadow-md">
+        ログイン
+      </button>
+
+      <!-- スマホ用三本線 -->
+      <button
+        id="mobile-menu-button"
+        class="md:hidden w-11 h-11 flex items-center justify-center rounded-full border border-stone-200 text-[#1e3932]"
+        aria-label="メニューを開く"
+        aria-expanded="false"
+        type="button"
+      >
+        <span class="hamburger-lines">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </div>
+  </div>
+
+  <!-- スマホ用メニュー -->
+  <div id="mobile-menu" class="mobile-menu md:hidden">
+    <div class="px-6 py-4 border-t border-stone-100 bg-white">
+      <div class="flex flex-col text-[13px] font-bold tracking-[0.12em] text-[#1e3932]">
+        <a href="menu.html" class="mobile-menu-link py-4 border-b border-stone-100" data-nav="menu">メニュー</a>
+        <a href="story.html" class="mobile-menu-link py-4 border-b border-stone-100" data-nav="story">ストーリー</a>
+        <a href="store.html" class="mobile-menu-link py-4 border-b border-stone-100" data-nav="store">ストア</a>
+        <a href="rewards.html" class="mobile-menu-link py-4 border-b border-stone-100" data-nav="rewards">リワード</a>
+      </div>
+
+      <div class="flex flex-col gap-3 pt-4">
+        <button class="w-full px-5 py-3 rounded-full border border-black text-[11px] font-bold tracking-widest hover:bg-black/5 transition">
+          新規登録
+        </button>
+        <button class="w-full px-5 py-3 rounded-full bg-black text-white text-[11px] font-bold tracking-widest hover:bg-gray-800 transition shadow-md">
+          ログイン
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
